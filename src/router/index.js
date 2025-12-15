@@ -2,6 +2,7 @@ import { createRouter,createWebHistory } from "vue-router";
 import HomeView from "@/views/HomeView.vue";
 import FoodDetailView from "@/views/FoodDetailView.vue";
 import FoodFindView from "@/views/FoodFindView.vue";
+import YoutubeView from "@/views/YoutubeView.vue";
 // Spring => @Controller 
 const routes=[
     {
@@ -18,8 +19,13 @@ const routes=[
         path:'/food/find',
         name:'food_find',
         component:FoodFindView
-
+    },
+    {
+        path:'/youtube/find',
+        name:'youtube_find',
+        component:YoutubeView
     }
+
 ]
 const router=createRouter({
     history:createWebHistory(process.env.BASE_URL),

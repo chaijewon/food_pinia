@@ -13,7 +13,7 @@
                         <li><router-link to="/food/find">맛집 검색</router-link></li>
                     </ul>
                 </li>
-                <li><router-link to="/board/list">커뮤니티</router-link></li>
+                <li><router-link to="/youtube/find">동영상검색</router-link></li>
 
             </ul>
         </div>

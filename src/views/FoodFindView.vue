@@ -7,7 +7,7 @@
                 <option value="name">맛집명</option>
                 <option value="type">음식종류</option>
             </select>
-            <input type="text" size="20" class="input-sm" v-model="ss">
+            <input type="text" size="20" class="input-sm" v-model="ss" @keyup.enter="find()">
             <button class="btn-sm btn-danger" @click="find()">검색</button>
         </div>
         <div class="row" style="margin-top: 20px;">
